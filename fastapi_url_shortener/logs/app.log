@@ -1,0 +1,6 @@
+2025-09-04 14:31:43,325 | INFO | method=GET path=/ status=404 time=0.00ms size=0B
+2025-09-04 14:32:36,560 | INFO | method=GET path=/ status=404 time=1.18ms size=0B
+2025-09-04 14:33:43,398 | INFO | method=GET path=/docs status=200 time=8.85ms size=0B
+2025-09-04 14:33:44,053 | INFO | method=GET path=/openapi.json status=200 time=6.64ms size=0B
+2025-09-04 14:40:53,573 | INFO | method=GET path=/shorturls/12345 status=404 time=66.57ms size=0B
+2025-09-04 14:43:22,960 | INFO | method=GET path=/12345 status=404 time=3.51ms size=0B
